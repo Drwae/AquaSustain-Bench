@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use AquaSustain-Bench, please cite it as below."
+type: dataset
+title: "AquaSustain-Bench: A Standardised Multi-Farm Benchmark Dataset and Evaluation Framework for Aquaculture Water Quality Prediction, Disease Risk Detection, and Autonomous Sustainability Control"
+authors:
+  - family-names: "El-Messery"
+    given-names: "Wael M."
+    affiliation: "Department of Agricultural Engineering, Faculty of Agriculture, Kafrelsheikh University, Kafrelsheikh 33516, Egypt"
+    email: "wael.elmessery@agr.kfs.edu.eg"
+    orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
+doi: "10.5281/zenodo.XXXXXXX"
+repository-code: "https://github.com/elmessery-lab/aquasustain-bench"
+url: "https://aquasustain-bench.github.io"
+license: "CC-BY-4.0"
+version: "1.0.0"
+date-released: "2026-01-01"
+keywords:
+  - aquaculture
+  - benchmark dataset
+  - water quality
+  - IoT sensor data
+  - disease risk
+  - federated learning
+  - digital twin
+  - deep reinforcement learning
+  - transfer learning
+  - precision aquaculture
+abstract: >
+  AquaSustain-Bench is the first open benchmark dataset and evaluation
+  framework for commercial aquaculture precision intelligence. It releases
+  47.8 million validated sensor-timestep observations from 12 commercial
+  partner farms across Egypt, Saudi Arabia, and Bangladesh, with 228
+  documented disease events and 8 standardised benchmark tasks covering
+  water quality forecasting, event detection, autonomous control,
+  transfer learning, onboarding speed, digital twin state estimation,
+  CPS pipeline latency, and federated multi-farm learning.
+references:
+  - type: article
+    title: "AquaFarm-DT: A Cyber-Physical Digital Twin Framework for Commercial Aquaculture"
+    authors:
+      - family-names: "El-Messery"
+        given-names: "Wael M."
+    journal: "Computers and Electronics in Agriculture"
+    year: 2026
+  - type: article
+    title: "AquaFarm-Fed: Physics-Stratified Federated Learning for Multi-Farm Aquaculture Intelligence"
+    authors:
+      - family-names: "El-Messery"
+        given-names: "Wael M."
+    journal: "IEEE Internet of Things Journal"
+    year: 2026

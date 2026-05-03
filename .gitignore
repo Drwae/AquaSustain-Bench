@@ -1,0 +1,51 @@
+## AquaSustain-Bench .gitignore
+
+# Dataset files (large — stored on Zenodo, not in Git)
+data/downloaded/
+data/raw_sensors/
+data/validated_sensors/
+*.parquet
+*.npy
+*.h5
+*.hdf5
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+.env
+.venv
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Model checkpoints (upload separately to HuggingFace/Zenodo)
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+
+# Results (commit only final tables; ignore intermediate runs)
+results/tmp/
+results/debug/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,59 @@
+event_id,farm_id,fleet,pool,event_type,event_category,onset_datetime_utc,peak_datetime_utc,recovery_datetime_utc,duration_hours,peak_severity,documentation_source,species,notes
+EVT_A1_001,A1,A,P,DO_crash,1,2023-03-14 03:15:00,2023-03-14 04:00:00,2023-03-14 06:30:00,3.25,DO_min_1.8_mg_L,sensor_threshold,O. niloticus,Pre-dawn hypoxia during algal bloom
+EVT_A1_002,A1,A,P,TAN_accumulation,2,2023-04-22 10:00:00,2023-04-22 14:30:00,2023-04-23 08:00:00,22.0,TAN_max_4.2_mg_L,sensor_threshold,O. niloticus,Biofilter overload after high feeding
+EVT_A1_003,A1,A,P,bacterial_disease,3,2023-06-05 00:00:00,2023-06-08 00:00:00,2023-06-18 00:00:00,312.0,mortality_pct_2.1,sensor_and_veterinary,O. niloticus,Aeromonas hydrophila confirmed
+EVT_A1_004,A1,A,P,DO_crash,1,2023-07-18 03:45:00,2023-07-18 04:30:00,2023-07-18 07:00:00,3.25,DO_min_1.4_mg_L,sensor_threshold,O. niloticus,Summer algal bloom event
+EVT_A1_005,A1,A,P,HAB_onset,4,2023-08-03 08:00:00,2023-08-05 12:00:00,2023-08-12 00:00:00,184.0,chlorophyll_a_exceedance,sensor_and_visual,O. niloticus,Blue-green algae bloom
+EVT_A1_006,A1,A,P,DO_crash,1,2023-09-22 04:00:00,2023-09-22 04:45:00,2023-09-22 08:00:00,4.0,DO_min_1.9_mg_L,sensor_threshold,O. niloticus,
+EVT_A1_007,A1,A,P,TAN_accumulation,2,2023-10-14 12:00:00,2023-10-14 18:00:00,2023-10-15 12:00:00,24.0,TAN_max_3.8_mg_L,sensor_threshold,O. niloticus,
+EVT_A1_008,A1,A,P,equipment_failure,5,2023-11-02 14:00:00,2023-11-02 15:30:00,2023-11-02 20:00:00,6.0,DO_drop_2.1_mg_L,sensor_threshold,O. niloticus,Aerator motor failure pond 7
+EVT_A1_009,A1,A,P,DO_crash,1,2023-11-28 03:30:00,2023-11-28 04:15:00,2023-11-28 07:30:00,4.0,DO_min_2.1_mg_L,sensor_threshold,O. niloticus,
+EVT_A1_010,A1,A,P,bacterial_disease,3,2024-01-10 00:00:00,2024-01-13 00:00:00,2024-01-22 00:00:00,288.0,mortality_pct_1.8,sensor_and_veterinary,O. niloticus,Column ulcer disease
+EVT_A1_011,A1,A,P,TAN_accumulation,2,2024-02-18 09:00:00,2024-02-18 16:00:00,2024-02-19 10:00:00,25.0,TAN_max_3.4_mg_L,sensor_threshold,O. niloticus,
+EVT_A1_012,A1,A,P,HAB_onset,4,2024-03-05 07:00:00,2024-03-07 14:00:00,2024-03-14 00:00:00,161.0,chlorophyll_a_exceedance,sensor_and_visual,O. niloticus,
+EVT_A1_013,A1,A,P,DO_crash,1,2024-04-14 03:45:00,2024-04-14 04:30:00,2024-04-14 08:00:00,4.25,DO_min_1.6_mg_L,sensor_threshold,O. niloticus,
+EVT_A1_014,A1,A,P,equipment_failure,5,2024-05-20 11:00:00,2024-05-20 12:00:00,2024-05-20 17:00:00,6.0,DO_drop_1.9_mg_L,sensor_threshold,O. niloticus,Pump failure inlet canal
+EVT_A1_015,A1,A,P,bacterial_disease,3,2024-06-01 00:00:00,2024-06-04 00:00:00,2024-06-15 00:00:00,336.0,mortality_pct_2.4,sensor_and_veterinary,O. niloticus,Streptococcosis confirmed
+EVT_A2_001,A2,A,P,DO_crash,1,2023-05-18 03:30:00,2023-05-18 04:15:00,2023-05-18 07:30:00,4.0,DO_min_2.0_mg_L,sensor_threshold,O. niloticus,
+EVT_A2_002,A2,A,P,TAN_accumulation,2,2023-07-12 11:00:00,2023-07-12 17:00:00,2023-07-13 11:00:00,24.0,TAN_max_3.6_mg_L,sensor_threshold,O. niloticus,
+EVT_A2_003,A2,A,P,bacterial_disease,3,2023-09-02 00:00:00,2023-09-05 00:00:00,2023-09-16 00:00:00,336.0,mortality_pct_1.6,sensor_and_veterinary,O. niloticus,
+EVT_A2_004,A2,A,P,DO_crash,1,2023-10-30 04:00:00,2023-10-30 04:45:00,2023-10-30 08:00:00,4.0,DO_min_1.8_mg_L,sensor_threshold,O. niloticus,
+EVT_A2_005,A2,A,P,HAB_onset,4,2023-12-08 08:00:00,2023-12-10 12:00:00,2023-12-17 00:00:00,160.0,chlorophyll_a_exceedance,sensor_and_visual,O. niloticus,
+EVT_A2_006,A2,A,P,TAN_accumulation,2,2024-01-22 10:00:00,2024-01-22 15:00:00,2024-01-23 10:00:00,24.0,TAN_max_2.9_mg_L,sensor_threshold,O. niloticus,
+EVT_A2_007,A2,A,P,equipment_failure,5,2024-02-14 13:00:00,2024-02-14 14:30:00,2024-02-14 19:00:00,6.0,DO_drop_1.7_mg_L,sensor_threshold,O. niloticus,
+EVT_A2_008,A2,A,P,DO_crash,1,2024-03-28 03:15:00,2024-03-28 04:00:00,2024-03-28 07:30:00,4.25,DO_min_1.9_mg_L,sensor_threshold,O. niloticus,
+EVT_A2_009,A2,A,P,bacterial_disease,3,2024-04-18 00:00:00,2024-04-21 00:00:00,2024-05-02 00:00:00,336.0,mortality_pct_1.9,sensor_and_veterinary,O. niloticus,
+EVT_A2_010,A2,A,P,TAN_accumulation,2,2024-05-30 09:00:00,2024-05-30 16:00:00,2024-05-31 09:00:00,24.0,TAN_max_3.1_mg_L,sensor_threshold,O. niloticus,
+EVT_B1_001,B1,B,R,TAN_accumulation,2,2023-04-08 12:00:00,2023-04-08 18:00:00,2023-04-09 14:00:00,26.0,TAN_max_2.8_mg_L,sensor_threshold,L. vannamei,Biofilter breakthrough event
+EVT_B1_002,B1,B,R,bacterial_disease,3,2023-06-12 00:00:00,2023-06-14 00:00:00,2023-06-24 00:00:00,288.0,mortality_pct_3.2,sensor_and_veterinary,L. vannamei,Vibriosis confirmed
+EVT_B1_003,B1,B,R,DO_crash,1,2023-08-22 04:30:00,2023-08-22 05:15:00,2023-08-22 08:30:00,4.0,DO_min_3.2_mg_L,sensor_threshold,L. vannamei,
+EVT_B1_004,B1,B,R,equipment_failure,5,2023-09-15 10:00:00,2023-09-15 11:00:00,2023-09-15 16:00:00,6.0,DO_drop_1.4_mg_L,sensor_threshold,L. vannamei,RAS pump failure loop 1
+EVT_B1_005,B1,B,R,TAN_accumulation,2,2023-10-28 11:00:00,2023-10-28 17:00:00,2023-10-29 13:00:00,26.0,TAN_max_2.4_mg_L,sensor_threshold,L. vannamei,
+EVT_B1_006,B1,B,R,bacterial_disease,3,2023-12-05 00:00:00,2023-12-08 00:00:00,2023-12-18 00:00:00,312.0,mortality_pct_2.8,sensor_and_veterinary,L. vannamei,WSSV-like symptoms
+EVT_B1_007,B1,B,R,TAN_accumulation,2,2024-01-18 12:00:00,2024-01-18 19:00:00,2024-01-19 14:00:00,26.0,TAN_max_3.1_mg_L,sensor_threshold,L. vannamei,
+EVT_B1_008,B1,B,R,DO_crash,1,2024-02-28 04:00:00,2024-02-28 04:45:00,2024-02-28 08:00:00,4.0,DO_min_3.4_mg_L,sensor_threshold,L. vannamei,
+EVT_B1_009,B1,B,R,equipment_failure,5,2024-04-10 09:00:00,2024-04-10 10:30:00,2024-04-10 15:00:00,6.0,DO_drop_1.2_mg_L,sensor_threshold,L. vannamei,UV steriliser failure
+EVT_B1_010,B1,B,R,bacterial_disease,3,2024-05-22 00:00:00,2024-05-25 00:00:00,2024-06-05 00:00:00,336.0,mortality_pct_2.1,sensor_and_veterinary,L. vannamei,
+EVT_B1_011,B1,B,R,TAN_accumulation,2,2024-06-15 11:00:00,2024-06-15 17:00:00,2024-06-16 13:00:00,26.0,TAN_max_2.6_mg_L,sensor_threshold,L. vannamei,
+EVT_B1_012,B1,B,R,DO_crash,1,2024-07-08 04:15:00,2024-07-08 05:00:00,2024-07-08 08:30:00,4.25,DO_min_3.3_mg_L,sensor_threshold,L. vannamei,
+EVT_C1_001,C1,C,P,DO_crash,1,2023-02-12 03:00:00,2023-02-12 03:45:00,2023-02-12 07:00:00,4.0,DO_min_0.4_mg_L,sensor_threshold,C. catla/L. rohita,Severe pre-dawn hypoxia
+EVT_C1_002,C1,C,P,DO_crash,1,2023-03-18 03:15:00,2023-03-18 04:00:00,2023-03-18 07:30:00,4.25,DO_min_0.6_mg_L,sensor_threshold,C. catla/L. rohita,
+EVT_C1_003,C1,C,P,TAN_accumulation,2,2023-04-25 10:00:00,2023-04-25 16:00:00,2023-04-26 12:00:00,26.0,TAN_max_5.8_mg_L,sensor_threshold,C. catla/L. rohita,Post-algal-bloom TAN spike
+EVT_C1_004,C1,C,P,bacterial_disease,3,2023-05-10 00:00:00,2023-05-14 00:00:00,2023-05-25 00:00:00,360.0,mortality_pct_3.8,sensor_and_veterinary,C. catla/L. rohita,
+EVT_C1_005,C1,C,P,HAB_onset,4,2023-06-02 07:00:00,2023-06-04 12:00:00,2023-06-12 00:00:00,161.0,chlorophyll_a_exceedance,sensor_and_visual,C. catla/L. rohita,Monsoon bloom
+EVT_C1_006,C1,C,P,DO_crash,1,2023-06-28 02:45:00,2023-06-28 03:30:00,2023-06-28 07:00:00,4.25,DO_min_0.3_mg_L,sensor_threshold,C. catla/L. rohita,Most severe DO crash recorded
+EVT_C1_007,C1,C,P,TAN_accumulation,2,2023-07-15 11:00:00,2023-07-15 18:00:00,2023-07-16 13:00:00,26.0,TAN_max_6.2_mg_L,sensor_threshold,C. catla/L. rohita,
+EVT_C1_008,C1,C,P,bacterial_disease,3,2023-08-08 00:00:00,2023-08-11 00:00:00,2023-08-22 00:00:00,336.0,mortality_pct_4.2,sensor_and_veterinary,C. catla/L. rohita,
+EVT_C1_009,C1,C,P,equipment_failure,5,2023-09-12 10:00:00,2023-09-12 12:00:00,2023-09-12 18:00:00,8.0,DO_drop_2.8_mg_L,sensor_threshold,C. catla/L. rohita,Solar panel failure 4 nodes
+EVT_C1_010,C1,C,P,DO_crash,1,2023-10-06 03:00:00,2023-10-06 03:45:00,2023-10-06 07:00:00,4.0,DO_min_0.8_mg_L,sensor_threshold,C. catla/L. rohita,
+EVT_C1_011,C1,C,P,HAB_onset,4,2023-11-14 08:00:00,2023-11-16 14:00:00,2023-11-23 00:00:00,160.0,chlorophyll_a_exceedance,sensor_and_visual,C. catla/L. rohita,
+EVT_C1_012,C1,C,P,TAN_accumulation,2,2023-12-20 10:00:00,2023-12-20 17:00:00,2023-12-21 12:00:00,26.0,TAN_max_4.8_mg_L,sensor_threshold,C. catla/L. rohita,
+EVT_C1_013,C1,C,P,bacterial_disease,3,2024-01-08 00:00:00,2024-01-11 00:00:00,2024-01-22 00:00:00,336.0,mortality_pct_3.1,sensor_and_veterinary,C. catla/L. rohita,
+EVT_C1_014,C1,C,P,DO_crash,1,2024-02-22 02:45:00,2024-02-22 03:30:00,2024-02-22 07:00:00,4.25,DO_min_0.5_mg_L,sensor_threshold,C. catla/L. rohita,
+EVT_C1_015,C1,C,P,equipment_failure,5,2024-03-18 11:00:00,2024-03-18 12:30:00,2024-03-18 17:00:00,6.0,DO_drop_2.4_mg_L,sensor_threshold,C. catla/L. rohita,Aerator failure pond 14
+EVT_C1_016,C1,C,P,TAN_accumulation,2,2024-04-10 10:00:00,2024-04-10 16:00:00,2024-04-11 12:00:00,26.0,TAN_max_5.4_mg_L,sensor_threshold,C. catla/L. rohita,
+EVT_C1_017,C1,C,P,bacterial_disease,3,2024-05-05 00:00:00,2024-05-08 00:00:00,2024-05-19 00:00:00,336.0,mortality_pct_2.9,sensor_and_veterinary,C. catla/L. rohita,
+EVT_C1_018,C1,C,P,DO_crash,1,2024-06-14 03:00:00,2024-06-14 03:45:00,2024-06-14 07:00:00,4.0,DO_min_0.7_mg_L,sensor_threshold,C. catla/L. rohita,Monsoon season hypoxia
+EVT_C1_019,C1,C,P,HAB_onset,4,2024-07-02 07:00:00,2024-07-04 13:00:00,2024-07-12 00:00:00,161.0,chlorophyll_a_exceedance,sensor_and_visual,C. catla/L. rohita,
+EVT_C1_020,C1,C,P,DO_crash,1,2024-07-28 02:30:00,2024-07-28 03:15:00,2024-07-28 07:00:00,4.5,DO_min_0.4_mg_L,sensor_threshold,C. catla/L. rohita,
+EVT_C1_021,C1,C,P,TAN_accumulation,2,2024-08-15 09:00:00,2024-08-15 15:00:00,2024-08-16 11:00:00,26.0,TAN_max_4.6_mg_L,sensor_threshold,C. catla/L. rohita,
