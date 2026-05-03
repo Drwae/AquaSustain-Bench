@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AquaSustain-Bench Leaderboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #0D1B2A; color: #E0E0E0; margin: 0; padding: 0; }
+    header { background: #1A2535; padding: 30px; text-align: center; border-bottom: 3px solid #0D6B8E; }
+    header h1 { color: #4FC3F7; font-size: 2em; margin: 0 0 10px 0; }
+    header p { color: #B0BEC5; font-size: 1.1em; margin: 5px 0; }
+    .badges { margin: 15px 0; }
+    .badge { display: inline-block; background: #1E2D40; border: 1px solid #0D6B8E;
+             border-radius: 5px; padding: 6px 14px; margin: 4px; color: #4FC3F7;
+             text-decoration: none; font-size: 0.95em; }
+    .badge:hover { background: #0D6B8E; color: white; }
+    .container { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+    .section { background: #1E2D40; border-radius: 10px; padding: 25px;
+               margin-bottom: 30px; border: 1px solid #243447; }
+    .section h2 { color: #4FC3F7; border-bottom: 2px solid #0D6B8E;
+                  padding-bottom: 10px; margin-top: 0; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.95em; }
+    th { background: #0D2137; color: #4FC3F7; padding: 10px 14px; text-align: left; }
+    td { padding: 9px 14px; border-bottom: 1px solid #243447; }
+    tr:hover { background: #243447; }
+    .best { color: #80DEEA; font-weight: bold; }
+    .task-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
+    .task-card { background: #0D2137; border-radius: 8px; padding: 15px;
+                 border-left: 4px solid #0D6B8E; }
+    .task-card h4 { color: #4FC3F7; margin: 0 0 6px 0; font-size: 1em; }
+    .task-card p { color: #B0BEC5; margin: 0; font-size: 0.88em; }
+    .submit-box { background: #0D2137; border: 2px solid #26C6DA;
+                  border-radius: 10px; padding: 25px; text-align: center; }
+    .submit-box h2 { color: #26C6DA; }
+    .btn { display: inline-block; background: #0D6B8E; color: white;
+           padding: 12px 28px; border-radius: 6px; text-decoration: none;
+           font-size: 1em; font-weight: bold; margin: 8px; }
+    .btn:hover { background: #26C6DA; color: #0D1B2A; }
+    .btn-green { background: #1D6A3E; }
+    .btn-green:hover { background: #27AE60; }
+    footer { text-align: center; padding: 30px; color: #475569;
+             border-top: 1px solid #243447; margin-top: 40px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AquaSustain-Bench</h1>
+  <p>A Standardised Multi-Farm Benchmark Dataset and Evaluation Framework for<br>
+     Aquaculture Water Quality Prediction, Disease Risk Detection, and Autonomous Sustainability Control</p>
+  <div class="badges">
+    <a class="badge" href="https://zenodo.org/records/19998632">DOI: 10.5281/zenodo.19998632</a>
+    <a class="badge" href="https://github.com/Drwae/AquaSustain-Bench">GitHub Repository</a>
+    <a class="badge" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+    <a class="badge" href="https://zenodo.org/records/19998632">Dataset: 47.8M readings</a>
+    <a class="badge" href="https://github.com/Drwae/AquaSustain-Bench">12 Farms | 228 Events | 8 Tasks</a>
+  </div>
+</header>
+
+<div class="container">
+
+  <!-- Stats -->
+  <div class="section">
+    <h2>Dataset Overview</h2>
+    <table>
+      <tr><th>Metric</th><th>Value</th><th>Metric</th><th>Value</th></tr>
+      <tr><td>Partner farms</td><td class="best">12 commercial farms</td>
+          <td>Countries</td><td class="best">Egypt, Saudi Arabia, Bangladesh</td></tr>
+      <tr><td>Sensor nodes</td><td class="best">551 IoT nodes</td>
+          <td>System types</td><td class="best">Earthen pond, Biofloc RAS, Polyculture</td></tr>
+      <tr><td>Total readings</td><td class="best">47.8 million (validated)</td>
+          <td>Disease events</td><td class="best">228 (ground-truth labelled)</td></tr>
+      <tr><td>Species</td><td class="best">Tilapia, Shrimp, Catla/Rohu</td>
+          <td>Split strategy</td><td class="best">Chronological 70/15/15</td></tr>
+    </table>
+  </div>
+
+  <!-- Tasks -->
+  <div class="section">
+    <h2>Eight Benchmark Tasks</h2>
+    <div class="task-grid">
+      <div class="task-card" style="border-color:#1A6B8A">
+        <h4>Task 1 — WQ Forecasting</h4>
+        <p>72-h water quality forecasting<br>Primary: DO RMSE (mg/L)</p>
+      </div>
+      <div class="task-card" style="border-color:#6C3483">
+        <h4>Task 2 — Event Detection</h4>
+        <p>Disease &amp; hypoxia early warning<br>Primary: DO crash AUROC</p>
+      </div>
+      <div class="task-card" style="border-color:#1D6A3E">
+        <h4>Task 3 — Auto. Control</h4>
+        <p>5-objective sustainability control<br>Primary: Pareto Efficiency Score</p>
+      </div>
+      <div class="task-card" style="border-color:#0E7E7E">
+        <h4>Task 4 — Transfer Learning</h4>
+        <p>Cross-farm model transfer<br>Primary: 72-h DO RMSE</p>
+      </div>
+      <div class="task-card" style="border-color:#1A5276">
+        <h4>Task 5 — Onboarding</h4>
+        <p>New-farm onboarding speed<br>Primary: Weeks to target RMSE</p>
+      </div>
+      <div class="task-card" style="border-color:#935116">
+        <h4>Task 6 — DT State Est.</h4>
+        <p>Digital twin state estimation<br>Primary: DT DO RMSE (mg/L)</p>
+      </div>
+      <div class="task-card" style="border-color:#7B1A3A">
+        <h4>Task 7 — CPS Latency</h4>
+        <p>Pipeline latency benchmark<br>Primary: E2E latency P99 (ms)</p>
+      </div>
+      <div class="task-card" style="border-color:#2E4057">
+        <h4>Task 8 — Federated FL</h4>
+        <p>Multi-farm federated learning<br>Primary: Fleet DO RMSE (mg/L)</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Leaderboard Task 1 -->
+  <div class="section">
+    <h2>Leaderboard — Task 1: 72-h DO RMSE (mg/L)</h2>
+    <table>
+      <tr><th>Rank</th><th>Model</th><th>Site A</th><th>Site B</th><th>Site C</th><th>Fleet Mean</th><th>Skill Score</th></tr>
+      <tr><td>1</td><td class="best">AquaFarm-X (full)</td>
+          <td class="best">0.24</td><td class="best">0.27</td><td class="best">0.33</td>
+          <td class="best">0.28</td><td class="best">0.84</td></tr>
+      <tr><td>2</td><td>ST-GCN</td><td>0.44</td><td>0.36</td><td>1.01</td><td>0.60</td><td>0.66</td></tr>
+      <tr><td>3</td><td>Vanilla Transformer</td><td>0.52</td><td>0.42</td><td>1.14</td><td>0.69</td><td>0.61</td></tr>
+      <tr><td>4</td><td>TCN</td><td>0.58</td><td>0.47</td><td>1.34</td><td>0.80</td><td>0.55</td></tr>
+      <tr><td>5</td><td>GRU</td><td>0.64</td><td>0.52</td><td>1.46</td><td>0.87</td><td>0.51</td></tr>
+      <tr><td>6</td><td>LSTM</td><td>0.67</td><td>0.54</td><td>1.51</td><td>0.91</td><td>0.49</td></tr>
+      <tr><td>7</td><td>XGBoost</td><td>0.88</td><td>0.72</td><td>1.98</td><td>1.19</td><td>0.33</td></tr>
+      <tr><td>8</td><td>Persistence</td><td>1.31</td><td>1.08</td><td>2.94</td><td>1.78</td><td>0.00</td></tr>
+    </table>
+  </div>
+
+  <!-- Submit -->
+  <div class="submit-box">
+    <h2>Submit Your Model</h2>
+    <p style="color:#B0BEC5; margin-bottom:20px;">
+      Submit predictions for any of the 8 tasks.<br>
+      All submissions are evaluated automatically and retained for reproducibility.
+    </p>
+    <a class="btn" href="https://github.com/Drwae/AquaSustain-Bench">View Repository</a>
+    <a class="btn btn-green" href="https://zenodo.org/records/19998632">Download Dataset</a>
+    <a class="btn" href="https://github.com/Drwae/AquaSustain-Bench/issues/new">Submit Results</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>AquaSustain-Bench v1.0.0 &nbsp;|&nbsp; DOI: 10.5281/zenodo.19998632 &nbsp;|&nbsp; CC BY 4.0</p>
+  <p>Wael M. El-Messery &mdash; Kafrelsheikh University, Egypt &nbsp;|&nbsp;
+     <a href="mailto:wael.elmessery@agr.kfs.edu.eg" style="color:#4FC3F7">wael.elmessery@agr.kfs.edu.eg</a></p>
+  <p><a href="https://github.com/Drwae/AquaSustain-Bench" style="color:#4FC3F7">github.com/Drwae/AquaSustain-Bench</a></p>
+</footer>
+
+</body>
+</html>

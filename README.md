@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/Dataset-CC%20BY%204.0-lightgreen.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Code License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-orange.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
-[![Leaderboard](https://img.shields.io/badge/Leaderboard-Live-brightgreen.svg)](https://aquasustain-bench.github.io)
+[![Leaderboard](https://img.shields.io/badge/Leaderboard-Live-brightgreen.svg)](https://drwae.github.io/AquaSustain-Bench)
 [![Paper](https://img.shields.io/badge/Paper-Scientific%20Data-red.svg)](#citation)
 
 ---
