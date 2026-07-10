@@ -118,7 +118,7 @@ pip install -e .
 python scripts/download_data.py --output_dir ./data/downloaded
 ```
 
-Or download manually from **Zenodo**: [https://doi.org/10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)
+Or download manually from **Zenodo**: https://doi.org/10.5281/zenodo.21249767
 
 ### 3. Load data and run evaluation
 
