@@ -192,7 +192,7 @@ python scripts/run_all_baselines.py --task 1 --farm all --output results/
 | ST-GCN | 0.44 | 0.36 | 1.01 | 0.60 | 0.66 |
 | **AquaFarm-X** | **0.24** | **0.27** | **0.33** | **0.28** | **0.84** |
 
-Submit to the [leaderboard](https://aquasustain-bench.github.io) to compare your model.
+Submit to the [leaderboard](https://drwae.github.io/AquaSustain-Bench) to compare your model.
 
 ---
 
