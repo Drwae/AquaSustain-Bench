@@ -7,13 +7,12 @@ authors:
     given-names: "Wael M."
     affiliation: "Department of Agricultural Engineering, Faculty of Agriculture, Kafrelsheikh University, Kafrelsheikh 33516, Egypt"
     email: "wael.elmessery@agr.kfs.edu.eg"
-    orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"
-doi: "10.5281/zenodo.XXXXXXX"
-repository-code: "https://github.com/elmessery-lab/aquasustain-bench"
-url: "https://aquasustain-bench.github.io"
+doi: "10.5281/zenodo.21249767"
+repository-code: "https://github.com/Drwae/AquaSustain-Bench"
+url: "https://drwae.github.io/AquaSustain-Bench"
 license: "CC-BY-4.0"
 version: "1.0.0"
-date-released: "2026-01-01"
+date-released: "2026-07-07"
 keywords:
   - aquaculture
   - benchmark dataset
