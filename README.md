@@ -205,10 +205,11 @@ Submit to the [leaderboard](https://aquasustain-bench.github.io) to compare your
              and Evaluation Framework for Aquaculture Water Quality Prediction,
              Disease Risk Detection, and Autonomous Sustainability Control},
   author  = {El-Messery, Wael M.},
-  journal = {Scientific Data},
+  journal = {Aquaculture International},
   year    = {2026},
-  doi     = {10.5281/zenodo.XXXXXXX},
-  url     = {https://github.com/elmessery-lab/aquasustain-bench}
+  note    = {Under review},
+  doi     = {10.5281/zenodo.21249767},
+  url     = {https://github.com/Drwae/AquaSustain-Bench}
 }
 ```
 
