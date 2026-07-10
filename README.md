@@ -106,12 +106,11 @@ aquasustain-bench/
 ### 1. Install
 
 ```bash
-git clone https://github.com/elmessery-lab/aquasustain-bench.git
-cd aquasustain-bench
+git clone https://github.com/Drwae/AquaSustain-Bench.git
+cd AquaSustain-Bench
 pip install -r requirements.txt
 pip install -e .
 ```
-
 ### 2. Download the dataset
 
 ```bash
